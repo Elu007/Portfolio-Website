@@ -1,0 +1,643 @@
+/* =========================================
+   HOMEPAGE BACKGROUND
+========================================= */
+
+.home-page {
+    background:
+        radial-gradient(ellipse at 12% 25%,
+            rgba(16, 185, 129, 0.10),
+            transparent 38%),
+        radial-gradient(ellipse at 90% 75%,
+            rgba(59, 130, 246, 0.09),
+            transparent 38%),
+        #070909;
+}
+
+.home-grid-overlay {
+    z-index: 0;
+    background-image:
+        linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+
+    mask-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.8),
+            transparent 95%);
+    -webkit-mask-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.8),
+            transparent 95%);
+}
+
+.home-glow {
+    z-index: 0;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.12;
+}
+
+.home-glow-left {
+    top: 15%;
+    left: -180px;
+    background: #10b981;
+}
+
+.home-glow-right {
+    right: -180px;
+    bottom: 5%;
+    background: #2563eb;
+}
+
+
+/* =========================================
+   PROFILE IMAGE
+========================================= */
+
+.profile-wrapper {
+    position: relative;
+}
+
+/*
+  Google-inspired four-colour circular ring.
+  The gradient is created with CSS, not baked
+  into your photograph.
+*/
+
+.profile-ring {
+    width: clamp(200px, 25vw, 255px);
+    aspect-ratio: 1 / 1;
+    padding: 5px;
+    border-radius: 50%;
+
+    background: conic-gradient(from -45deg,
+            #4285f4 0deg 90deg,
+            #34a853 90deg 180deg,
+            #fbbc05 180deg 270deg,
+            #ea4335 270deg 360deg);
+
+    box-shadow:
+        0 0 20px rgba(66, 133, 244, 0.22),
+        0 0 35px rgba(52, 168, 83, 0.13),
+        0 0 55px rgba(251, 188, 5, 0.08);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.profile-ring-inner {
+    width: 100%;
+    height: 100%;
+    padding: 4px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #090d0c;
+}
+
+.profile-photo {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+    background:
+        radial-gradient(circle at 50% 35%,
+            rgba(52, 211, 153, 0.12),
+            transparent 65%),
+        #111916;
+}
+
+/* Both images occupy the same circular frame. */
+
+.profile-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    transition:
+        opacity 0.65s ease,
+        transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Original profile photograph */
+
+.profile-image-default {
+    z-index: 2;
+    object-fit: contain;
+    object-position: center center;
+    padding: 3px;
+    opacity: 1;
+}
+
+/* Developer working at a desk */
+
+.profile-image-hover {
+    z-index: 3;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transform: scale(1.08);
+}
+
+/* Hover and keyboard interaction */
+
+@media (hover: hover) and (pointer: fine) {
+    .profile-photo:hover .profile-image-default {
+        opacity: 0;
+        transform: scale(1.06);
+    }
+
+    .profile-photo:hover .profile-image-hover {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    .profile-ring:hover {
+        transform: translateY(-4px);
+
+        box-shadow:
+            0 0 28px rgba(66, 133, 244, 0.30),
+            0 0 45px rgba(52, 168, 83, 0.22),
+            0 0 65px rgba(251, 188, 5, 0.12);
+    }
+}
+
+.profile-photo:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: -5px;
+}
+
+.profile-photo:focus-visible .profile-image-default {
+    opacity: 0;
+}
+
+.profile-photo:focus-visible .profile-image-hover {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.profile-hint {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #71717a;
+    font-family: monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+}
+
+.profile-hint-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 9px rgba(52, 211, 153, 0.8);
+}
+
+
+/* =========================================
+   HERO TYPOGRAPHY
+========================================= */
+
+.hero-name {
+    background: linear-gradient(105deg,
+            #ffffff 0%,
+            #e4e4e7 50%,
+            #a1a1aa 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================
+   RESUME AND CONNECT BUTTONS
+========================================= */
+
+.resume-button {
+    color: #05130d;
+
+    background: linear-gradient(110deg,
+            #34d399,
+            #6ee7b7);
+
+    box-shadow: 0 0 20px rgba(52, 211, 153, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.resume-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(52, 211, 153, 0.3);
+}
+
+.connect-button {
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    background: rgba(255, 255, 255, 0.025);
+
+    transition: all 0.3s ease;
+}
+
+.connect-button:hover {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.08);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
+
+.social-link {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+
+    color: #a1a1aa;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 10px;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.24);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.10);
+}
+
+/* =========================================
+   TERMINAL WINDOW
+========================================= */
+
+.terminal-container {
+    width: 100%;
+    max-width: 640px;
+    margin-inline: auto;
+}
+
+.terminal-window {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(52, 211, 153, 0.20);
+    border-radius: 14px;
+
+    background: rgba(5, 10, 8, 0.88);
+
+    box-shadow:
+        0 20px 70px rgba(0, 0, 0, 0.45),
+        0 0 30px rgba(16, 185, 129, 0.07),
+        inset 0 1px rgba(255, 255, 255, 0.035);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    transition:
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.terminal-window:hover {
+    border-color: rgba(52, 211, 153, 0.35);
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.50),
+        0 0 40px rgba(16, 185, 129, 0.11);
+}
+
+
+/* =========================================
+   TERMINAL HEADER
+========================================= */
+
+.terminal-header {
+    display: flex;
+    height: 52px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.terminal-dot {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   TERMINAL BODY
+========================================= */
+
+.terminal-body {
+    box-sizing: border-box;
+
+    /* Reserve space for the complete terminal content */
+    min-height: 665px;
+
+    padding: clamp(18px, 3vw, 30px);
+
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.terminal-command {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 13px;
+
+    color: #d1fae5;
+    font-size: 12px;
+}
+
+.terminal-prompt {
+    flex-shrink: 0;
+    color: #34d399;
+    font-weight: 700;
+}
+
+.terminal-muted {
+    color: #64748b;
+}
+
+.terminal-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 13px;
+    font-size: 11px;
+}
+
+.terminal-key {
+    color: #67e8a5;
+}
+
+.terminal-divider {
+    height: 1px;
+    width: 100%;
+    margin: 23px 0;
+
+    background: linear-gradient(to right,
+            rgba(52, 211, 153, 0.30),
+            rgba(52, 211, 153, 0.04),
+            transparent);
+}
+
+
+/* =========================================
+   TERMINAL PROGRESSIVE REVEAL
+   Controlled by React bootStep state
+========================================= */
+
+.terminal-reveal {
+    animation: terminal-appear 0.5s ease-out both;
+}
+
+@keyframes terminal-appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+        filter: blur(3px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+/* Typing cursor */
+.terminal-cursor {
+  display: inline-block;
+  width: 7px;
+  height: 14px;
+  margin-left: 3px;
+  vertical-align: middle;
+  background: #34d399;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.6);
+  animation: terminal-blink 1s steps(2, start) infinite;
+}
+
+/* Keep terminal footer at the bottom */
+.terminal-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.terminal-footer {
+  margin-top: auto;
+}
+
+.terminal-divider-compact {
+  margin: 12px 0;
+}
+
+/* =========================================
+   TERMINAL SKILLS
+========================================= */
+
+.terminal-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-left: 21px;
+}
+
+.terminal-skill {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 6px 10px;
+
+    border: 1px solid rgba(52, 211, 153, 0.19);
+    border-radius: 5px;
+
+    color: #6ee7b7;
+    background: rgba(16, 185, 129, 0.065);
+
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.terminal-skill:hover {
+    color: #ffffff;
+    border-color: rgba(52, 211, 153, 0.55);
+    background: rgba(16, 185, 129, 0.13);
+
+    box-shadow:
+        0 0 12px rgba(52, 211, 153, 0.10);
+}
+
+
+/* =========================================
+   TERMINAL MISSION / QUOTE
+========================================= */
+
+.terminal-quote {
+    margin-top: 26px;
+    padding: 17px 18px;
+
+    border-left: 2px solid #34d399;
+    border-radius: 0 8px 8px 0;
+
+    background: linear-gradient(100deg,
+            rgba(16, 185, 129, 0.09),
+            rgba(16, 185, 129, 0.015));
+}
+
+
+/* =========================================
+   TERMINAL FOOTER
+========================================= */
+
+.terminal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-top: 26px;
+    padding-top: 17px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.terminal-cursor {
+    display: inline-block;
+    width: 7px;
+    height: 15px;
+
+    background: #34d399;
+
+    box-shadow:
+        0 0 10px rgba(52, 211, 153, 0.6);
+
+    animation: terminal-blink 1s steps(2, start) infinite;
+}
+
+@keyframes terminal-blink {
+    to {
+        visibility: hidden;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE ADJUSTMENTS
+========================================= */
+
+@media (max-width: 1023px) {
+    .terminal-container {
+        width: 100%;
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 640px) {
+    .terminal-header {
+        height: 46px;
+        padding-inline: 13px;
+    }
+
+    .terminal-body {
+        box-sizing: border-box;
+        min-height: 760px;
+
+        padding: 18px 15px;
+        font-size: 11px;
+    }
+
+    .terminal-command {
+        font-size: 11px;
+    }
+
+    .terminal-info {
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .terminal-skills {
+        gap: 7px;
+        padding-left: 0;
+    }
+
+    .terminal-skill {
+        padding: 5px 8px;
+        font-size: 9px;
+    }
+
+    .terminal-divider {
+        margin: 18px 0;
+    }
+
+    .terminal-quote {
+        padding: 14px;
+    }
+
+    .terminal-footer {
+        align-items: flex-start;
+    }
+
+    .terminal-caption {
+        font-size: 8px;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .terminal-reveal {
+        animation: none;
+    }
+
+    .terminal-cursor {
+        animation: none;
+    }
+
+    .terminal-window,
+    .terminal-skill {
+        transition: none;
+    }
+}

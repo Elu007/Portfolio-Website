@@ -1,0 +1,662 @@
+/* =========================================
+   EXPERIENCE PAGE BACKGROUND
+========================================= */
+
+.experience-page {
+  background:
+    radial-gradient(
+      ellipse at 8% 12%,
+      rgba(16, 185, 129, 0.085),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 92% 45%,
+      rgba(37, 99, 235, 0.065),
+      transparent 40%
+    ),
+    #070909;
+}
+
+.experience-grid-overlay {
+  z-index: 0;
+
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+
+  background-size: 48px 48px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.8),
+    transparent 95%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.8),
+    transparent 95%
+  );
+}
+
+.experience-glow {
+  z-index: 0;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.12;
+}
+
+.experience-glow-one {
+  top: 8%;
+  left: -170px;
+  background: #10b981;
+}
+
+.experience-glow-two {
+  top: 45%;
+  right: -180px;
+  background: #2563eb;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.experience-page-header {
+  position: relative;
+}
+
+.experience-status-dot {
+  display: inline-block;
+  flex-shrink: 0;
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: #34d399;
+
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.75);
+}
+
+.experience-heading {
+  color: #f4f4f5;
+}
+
+.experience-heading::selection {
+  background: rgba(52, 211, 153, 0.3);
+}
+
+
+/* =========================================
+   CURRENT ROLE BADGE
+========================================= */
+
+.experience-current-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 7px 11px;
+
+  border: 1px solid rgba(52, 211, 153, 0.22);
+  border-radius: 999px;
+
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.07);
+
+  font-family: monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   FEATURED TCS EXPERIENCE
+========================================= */
+
+.experience-featured-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: clamp(20px, 4vw, 34px);
+
+  border: 1px solid rgba(52, 211, 153, 0.18);
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      125deg,
+      rgba(16, 185, 129, 0.055),
+      rgba(255, 255, 255, 0.018) 55%,
+      rgba(37, 99, 235, 0.025)
+    ),
+    rgba(8, 12, 11, 0.9);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.28),
+    inset 0 1px rgba(255, 255, 255, 0.025);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.experience-featured-card:hover {
+  border-color: rgba(52, 211, 153, 0.32);
+
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.32),
+    0 0 30px rgba(16, 185, 129, 0.055);
+}
+
+.experience-featured-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.experience-company-logo-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 120px;
+  height: 100px;
+  flex-shrink: 0;
+
+  padding: 14px;
+
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+
+  background: #ffffff;
+}
+
+.experience-tcs-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.experience-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 8px 11px;
+
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 7px;
+
+  color: #a1a1aa;
+  background: rgba(255, 255, 255, 0.025);
+
+  font-family: monospace;
+  font-size: 10px;
+}
+
+.experience-meta-chip svg {
+  color: #34d399;
+  flex-shrink: 0;
+}
+
+.experience-description {
+  padding: 17px 19px;
+
+  border-left: 2px solid rgba(52, 211, 153, 0.55);
+  border-radius: 0 8px 8px 0;
+
+  background: rgba(16, 185, 129, 0.035);
+}
+
+
+/* =========================================
+   PERFORMANCE METRICS
+========================================= */
+
+.experience-metric-card {
+  padding: 17px;
+
+  border: 1px solid rgba(52, 211, 153, 0.12);
+  border-radius: 9px;
+
+  background: rgba(16, 185, 129, 0.035);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.experience-metric-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(52, 211, 153, 0.32);
+  background: rgba(16, 185, 129, 0.07);
+}
+
+
+/* =========================================
+   KEY CONTRIBUTIONS
+========================================= */
+
+.experience-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 12px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.018);
+
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.experience-highlight:hover {
+  border-color: rgba(52, 211, 153, 0.18);
+  background: rgba(16, 185, 129, 0.035);
+}
+
+
+/* =========================================
+   TECHNOLOGY TAGS
+========================================= */
+
+.experience-tech-tag {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 7px 11px;
+
+  border: 1px solid rgba(52, 211, 153, 0.16);
+  border-radius: 6px;
+
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.055);
+
+  font-family: monospace;
+  font-size: 10px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.experience-tech-tag:hover {
+  color: #ffffff;
+  border-color: rgba(52, 211, 153, 0.45);
+  background: rgba(16, 185, 129, 0.11);
+
+  box-shadow:
+    0 0 12px rgba(52, 211, 153, 0.08);
+}
+
+
+/* =========================================
+   TCS LEARNING RECOGNITION
+========================================= */
+
+.experience-recognition {
+  padding: 20px;
+
+  border: 1px solid rgba(52, 211, 153, 0.14);
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(16, 185, 129, 0.065),
+      rgba(255, 255, 255, 0.015)
+    );
+}
+
+
+/* =========================================
+   EARLIER EXPERIENCE CARDS
+========================================= */
+
+.experience-history-card {
+  padding: 23px;
+
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.experience-history-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(52, 211, 153, 0.23);
+  background: rgba(16, 185, 129, 0.025);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.23),
+    0 0 20px rgba(16, 185, 129, 0.035);
+}
+
+
+/* Internship image preview */
+
+.experience-history-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 112px;
+  height: 88px;
+  flex-shrink: 0;
+
+  padding: 7px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(52, 211, 153, 0.20);
+  border-radius: 8px;
+
+  background: #f8fafc;
+}
+
+.experience-history-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   FREELANCE WORK CARDS
+========================================= */
+
+.experience-freelance-card {
+  padding: 23px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.experience-freelance-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(52, 211, 153, 0.25);
+  background: rgba(16, 185, 129, 0.035);
+}
+
+.experience-freelance-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+
+  padding: 10px;
+
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 9px;
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.experience-freelance-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   CERTIFICATION CARDS
+========================================= */
+
+.experience-certificate-card {
+  height: 100%;
+  padding: 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.experience-certificate-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(52, 211, 153, 0.25);
+  background: rgba(16, 185, 129, 0.035);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.20);
+}
+
+.experience-certificate-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 155px;
+  width: 100%;
+
+  padding: 12px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(52, 211, 153, 0.15);
+  border-radius: 8px;
+
+  background: #f8fafc;
+}
+
+.experience-certificate-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.experience-learning-card {
+  padding: 23px;
+
+  border: 1px solid rgba(52, 211, 153, 0.14);
+  border-radius: 11px;
+
+  background: rgba(16, 185, 129, 0.035);
+}
+
+
+/* =========================================
+   RESUME BUTTON
+========================================= */
+
+.experience-resume-button {
+  color: #05130d;
+
+  background: linear-gradient(
+    110deg,
+    #34d399,
+    #6ee7b7
+  );
+
+  box-shadow:
+    0 0 18px rgba(52, 211, 153, 0.09);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.experience-resume-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 0 25px rgba(52, 211, 153, 0.25);
+}
+
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.experience-closing-section {
+  padding: 28px;
+
+  border: 1px solid rgba(52, 211, 153, 0.16);
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(16, 185, 129, 0.065),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .experience-featured-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .experience-company-logo-panel {
+    width: 95px;
+    height: 85px;
+    padding: 10px;
+  }
+
+  .experience-history-card {
+    padding: 19px;
+  }
+
+  .experience-highlight {
+    gap: 9px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience-grid-overlay {
+    background-size: 34px 34px;
+  }
+
+  .experience-current-badge {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+
+  .experience-company-logo-panel {
+    width: 78px;
+    height: 74px;
+    padding: 8px;
+  }
+
+  .experience-meta-chip {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+
+  .experience-description {
+    padding: 13px;
+  }
+
+  .experience-metric-card {
+    padding: 14px;
+  }
+
+  .experience-recognition {
+    padding: 16px;
+  }
+
+  .experience-history-image {
+    width: 88px;
+    height: 76px;
+  }
+
+  .experience-freelance-card {
+    padding: 18px;
+  }
+
+  .experience-certificate-card {
+    padding: 16px;
+  }
+
+  .experience-certificate-image {
+    height: 135px;
+  }
+
+  .experience-learning-card {
+    padding: 17px;
+  }
+
+  .experience-closing-section {
+    padding: 20px;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-featured-card,
+  .experience-metric-card,
+  .experience-highlight,
+  .experience-tech-tag,
+  .experience-history-card,
+  .experience-freelance-card,
+  .experience-certificate-card,
+  .experience-resume-button {
+    transition: none;
+  }
+}
