@@ -102,7 +102,7 @@ export default function Contact() {
   };
 
   return (
-    <main className="contact-page" id="contact">
+    <main className="contact-page page-shell" id="contact">
       <div className="contact-background-grid" aria-hidden="true" />
       <div className="contact-glow contact-glow-one" aria-hidden="true" />
       <div className="contact-glow contact-glow-two" aria-hidden="true" />

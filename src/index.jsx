@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import "./styles/page-layout.css";
 import './index.css';
 import App from './App';
 import { BrowserRouter } from 'react-router-dom';
@@ -12,4 +13,3 @@ root.render(
     </React.StrictMode>
   </BrowserRouter>
 );
-

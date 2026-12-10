@@ -1,0 +1,47 @@
+/* Shared spacing for all content pages */
+
+.page-shell {
+  padding-top: 28px !important;
+}
+
+/* Mobile spacing */
+
+@media (max-width: 650px) {
+  .page-shell {
+    padding-top: 18px !important;
+  }
+}
+
+/* Shared Page Eyebrow */
+
+.page-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 9px 15px;
+
+  border: 1px solid rgba(52, 211, 153, 0.2);
+  border-radius: 100px;
+
+  background: rgba(16, 185, 129, 0.07);
+  color: #6ee7b7;
+
+  font-family: monospace;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.6px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* Shared Green Status Dot */
+
+.page-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 12px rgba(52, 211, 153, 0.85);
+}

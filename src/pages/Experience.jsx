@@ -145,7 +145,7 @@ const additionalLearning = [
 
 const Experience = () => {
   return (
-    <main className="experience-page relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
+    <main className="experience-page page-shell relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
 
       {/* Background Effects */}
       <div className="experience-grid-overlay pointer-events-none absolute inset-0" />
@@ -153,7 +153,7 @@ const Experience = () => {
       <div className="experience-glow experience-glow-one pointer-events-none absolute" />
       <div className="experience-glow experience-glow-two pointer-events-none absolute" />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:px-10 lg:py-16">
+      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-12 sm:px-8 lg:px-10 lg:pb-16">
 
         {/* =====================================
             PAGE HEADER
@@ -161,12 +161,11 @@ const Experience = () => {
 
         <header className="experience-page-header mb-12 text-center">
 
-          <div className="mb-4 flex items-center justify-center gap-2">
-            <span className="experience-status-dot" />
-
-            <span className="font-mono text-[10px] tracking-[0.2em] text-emerald-400">
-              CAREER_AND_PROFESSIONAL_JOURNEY
-            </span>
+          <div className="mb-4 flex justify-center">
+            <div className="page-eyebrow">
+              <span className="page-eyebrow-dot" />
+              05 / CAREER_AND_PROFESSIONAL_JOURNEY
+            </div>
           </div>
 
           <h1 className="experience-heading text-4xl font-bold tracking-tight sm:text-5xl">
@@ -231,7 +230,7 @@ const Experience = () => {
                 </h2>
 
                 <h3 className="mt-2 text-sm font-semibold text-emerald-300 sm:text-base">
-                  Assistant System Engineer
+                  Systems Engineer
                   <span className="mx-2 text-zinc-600">·</span>
                   Frontend Developer
                 </h3>

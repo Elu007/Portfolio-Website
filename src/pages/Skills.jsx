@@ -282,7 +282,7 @@ const InterestCard = ({ interest }) => {
 
 const Skills = () => {
   return (
-    <main className="skills-page relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
+    <main className="skills-page page-shell relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
 
       {/* Background Effects */}
       <div className="skills-grid-overlay absolute inset-0 pointer-events-none" />
@@ -291,7 +291,7 @@ const Skills = () => {
       <div className="skills-glow skills-glow-right absolute pointer-events-none" />
 
 
-      <div className="relative z-10 mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:px-10 lg:py-16">
+      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-12 sm:px-8 lg:px-10 lg:pb-16">
 
         {/* =====================================
             PAGE HEADING
@@ -299,14 +299,11 @@ const Skills = () => {
 
         <header className="skills-page-header mb-12 text-center">
 
-          <div className="mb-4 flex items-center justify-center gap-2">
-
-            <span className="skills-status-dot" />
-
-            <span className="font-mono text-[10px] tracking-[0.2em] text-emerald-400">
-              01 / TECHNICAL_EXPERTISE
-            </span>
-
+          <div className="mb-4 flex justify-center">
+            <div className="page-eyebrow">
+              <span className="page-eyebrow-dot" />
+              02 / TECHNICAL_EXPERTISE
+            </div>
           </div>
 
           <h1 className="skills-main-heading text-4xl font-bold tracking-tight sm:text-5xl">

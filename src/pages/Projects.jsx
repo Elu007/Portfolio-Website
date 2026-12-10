@@ -53,12 +53,12 @@ const projects = [
 
 const Projects = () => {
   return (
-    <main className="projects-page">
+    <main className="projects-page page-shell">
       <div className="projects-container">
         <header className="projects-header">
-          <div className="projects-eyebrow">
-            <span />
-            MY WORK
+          <div className="page-eyebrow projects-header-eyebrow">
+            <span className="page-eyebrow-dot" />
+            03 / SELECTED_PROJECTS
           </div>
 
           <h1>

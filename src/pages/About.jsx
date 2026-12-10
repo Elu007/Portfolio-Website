@@ -45,14 +45,14 @@ const quickFacts = [
 
 const About = () => {
   return (
-    <main className="about-page relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
+    <main className="about-page page-shell relative isolate min-h-[calc(100vh-4rem)] overflow-hidden text-white">
 
       {/* Background Effects */}
       <div className="about-grid-overlay absolute inset-0 pointer-events-none" />
       <div className="about-glow about-glow-one absolute pointer-events-none" />
       <div className="about-glow about-glow-two absolute pointer-events-none" />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:px-10 lg:py-16">
+      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-12 sm:px-8 lg:px-10 lg:pb-16">
 
         {/* =====================================
             INTRODUCTION / HERO
@@ -63,11 +63,9 @@ const About = () => {
           {/* Left: Introduction */}
           <div className="about-intro">
 
-            <div className="mb-5 flex items-center gap-3">
-              <span className="about-status-dot" />
-              <span className="font-mono text-xs tracking-[0.2em] text-emerald-400">
-                01 / ABOUT_ME
-              </span>
+            <div className="page-eyebrow mb-5">
+              <span className="page-eyebrow-dot" />
+              01 / ABOUT_ME
             </div>
 
             <h1 className="about-heading text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
